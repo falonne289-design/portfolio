@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MON PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <span class="logo"> NZEKUIE NGOUANA FALONNE.</span>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+        <span class="hero-tag">✦ Disponible pour des opportunités</span>
+        <h1>
+            Bonjour, je suis
+            <span class="name">Falonne</span>
+        </h1>
+        <p class="hero-sub">
+            Étudiante en Génie Informatique DUT 1 à l'IUT de Douala.
+            Passionnée par le développement web et les intelligences artificielles.
+        </p>
+        <div class="hero-btns">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+        <div class="scroll-line">Défiler pour découvrir</div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos">
+        <div class="apropos-grid">
+            <div class="apropos-img">👩🏾‍💻</div>
+            <div>
+                <p class="section-label">À propos de moi</p>
+                <h2 class="section-title reveal">Construire le<br>futur numérique</h2>
+                <p class="section-desc reveal">
+                    Je suis Falonne, étudiante en première année de DUT1 en Génie Informatique
+                    à l'IUT de Douala, Cameroun. Je me passionne pour le développement web,
+                    la conception UI/UX et l'intelligence artificielle. Mon objectif :
+                    me spécialiser en IA à long terme.
+                </p>
+                <div class="apropos-stats reveal">
+                    <div class="stat-box">
+                        <div class="stat-num">1ère</div>
+                        <div class="stat-label">Année DUT1 GI</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">1+</div>
+                        <div class="stat-label">Projet réalisé</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">6+</div>
+                        <div class="stat-label">Compétences acquises</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">🎯</div>
+                        <div class="stat-label">Master IA en vue</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences">
+        <p class="section-label">Ce que je sais faire</p>
+        <h2 class="section-title reveal">Mes Compétences</h2>
+        <p class="section-desc reveal">Des bases solides construites à travers des cours et projets pratiques.</p>
+        <div class="competences-grid">
+            <div class="comp-card reveal">
+                <span class="comp-icon">💻</span>
+                <div class="comp-name">HTML / CSS</div>
+                <div class="comp-desc">Création de pages web structurées et stylisées, responsive design.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:80%"></div></div>
+            </div>
+            <div class="comp-card reveal">
+                <span class="comp-icon">⚡</span>
+                <div class="comp-name">JavaScript</div>
+                <div class="comp-desc">Interactions dynamiques, fetch API.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:60%"></div></div>
+            </div>
+            <div class="comp-card reveal">
+                <span class="comp-icon">🐍</span>
+                <div class="comp-name">Python</div>
+                <div class="comp-desc">Programmation orientée données.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:55%"></div></div>
+            </div>
+            <div class="comp-card reveal">
+                <span class="comp-icon">🗄️</span>
+                <div class="comp-name">SQL / Bases de données</div>
+                <div class="comp-desc">Modélisation Merise, requêtes SQL, MySQL.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:65%"></div></div>
+            </div>
+            <div class="comp-card reveal">
+                <span class="comp-icon">🎨</span>
+                <div class="comp-name">Figma / UX Design</div>
+                <div class="comp-desc">Prototypage d'interfaces, lois de Fitts et Hick, wireframes.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:70%"></div></div>
+            </div>
+            <div class="comp-card reveal">
+                <span class="comp-icon">🌐</span>
+                <div class="comp-name">Réseaux & Cloud</div>
+                <div class="comp-desc">Subnetting, Packet Tracer, notions de cloud computing.</div>
+                <div class="comp-bar"><div class="comp-fill" style="width:60%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets">
+        <p class="section-label">Ce que j'ai créé</p>
+        <h2 class="section-title reveal">Mes Projets</h2>
+        <p class="section-desc reveal">Des projets concrets réalisés dans le cadre de ma formation.</p>
+        <div class="projets-grid">
+            <div class="projet-card reveal">
+                <span class="projet-icon">🎯</span>
+                <div class="projet-title">Application de Quiz</div>
+                <p class="projet-desc">
+                    Application web interactive permettant de répondre à des quiz
+                    sur différents thèmes. Développée en HTML, CSS et JavaScript
+                    avec intégration de l'API Claude d'Anthropic.
+                </p>
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">API Claude</span>
+                </div>
+            </div>
+            <div class="projet-card reveal">
+                <span class="projet-icon">🎨</span>
+                <div class="projet-title">Prototype UX — Portfolio</div>
+                <p class="projet-desc">
+                    Maquette interactive de ce portfolio réalisée sur Figma,
+                    en appliquant les principes UX/UI : loi de Fitts, loi de Hick,
+                    hiérarchie visuelle et navigation intuitive.
+                </p>
+                <div class="tags">
+                    <span class="tag">Figma</span>
+                    <span class="tag">UX Design</span>
+                    <span class="tag">Prototypage</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact-inner">
+            <p class="section-label">Restons en contact</p>
+            <h2 class="section-title reveal">Me Contacter</h2>
+            <p class="section-desc reveal" style="margin:0 auto; text-align:center;">
+                Tu as un projet, une question ou une opportunité ? N'hésite pas à me contacter !
+            </p>
+            <div class="contact-links reveal">
+                <a href="mailto:falonne288@gmail.com" class="contact-link">📧 falonne288@gmail.com</a>
+                <a href="#" class="contact-link">📍 Douala, Cameroun</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <span>© 2026 Falonne · Génie Informatique, IUT de Douala</span>
+        <span>Fait avec ❤️ & beaucoup de café</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
